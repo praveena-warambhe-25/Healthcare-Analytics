@@ -105,7 +105,7 @@ The original dataset and modified working copies are maintained locally and are 
 - DAX measures and calculated columns
 - KPI cards and interactive visualizations
 - Slicer synchronization and filter management
-- Bookmarks and reset-filter buttons
+- Clear filter buttons
 - Page navigation and dashboard design
 - Currency, percentage, and numerical formatting
 
@@ -397,7 +397,7 @@ Compares departments based on admission volume, revenue generation, length of st
 - Used synchronized filters for Admission Date Range and Department where appropriate.
 - Configured relevant shared filters for Admission Type and Insurance Type.
 - Added additional patient-specific filters to the Patient Analysis page.
-- Implemented Clear All Filters buttons using bookmarks to reset selected filters.
+- Implemented Clear All Filters buttons to reset selected filters.
 - Added a page navigator with icons to move between the four dashboard pages.
 - Used KPI cards, trend charts, bar charts, and doughnut charts to present information clearly.
 - Applied consistent formatting, titles, and visual design across the dashboard.
@@ -544,8 +544,6 @@ Healthcare-Analytics/
 │
 ├── Documentation/
 │   ├── Healthcare_Analytics_End_to_End_Project_Documentation.pdf
-│   ├── Healthcare_Analytics_SQL_Project_Detailed_Guide.pdf
-│   └── Healthcare_Analytics_SQL_Project_Full_Scripts.pdf
 │
 └── README.md
 ```

@@ -428,8 +428,7 @@ Healthcare-Analytics/
 │   └── healthcare_analytics_dashboard.pdf
 │
 ├── Documentation/
-│   ├── Healthcare_Analytics_SQL_Project_Detailed_Guide.pdf
-│   └── Healthcare_Analytics_SQL_Project_Full_Scripts.pdf
+│   ├── Healthcare_Analytics_End_to_End_Project_Documentation.pdf
 │
 └── README.md
 ```
